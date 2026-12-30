@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hd1",
+    "title": "Ngày Chủ nhật xanh",
+    "organization": "Đoàn",
+    "summary": "Ra quân dọn vệ sinh khu dân cư.",
+    "content": "Đoàn viên tham gia thu gom rác và chăm sóc cây xanh. Mang theo găng tay và nước uống. (Nội dung minh họa)",
+    "startTime": "2027-01-17T07:00",
+    "location": "Nhà văn hóa (địa điểm mẫu)",
+    "registrationUrl": "https://forms.google.com/",
+    "registrationDeadline": "2027-01-15T17:00",
+    "images": [
+      "https://picsum.photos/seed/hd1-0/800/600",
+      "https://picsum.photos/seed/hd1-1/800/600",
+      "https://picsum.photos/seed/hd1-2/800/600",
+      "https://picsum.photos/seed/hd1-3/800/600"
+    ]
+  },
+  {
+    "id": "hd2",
+    "title": "Giải bóng chuyền thanh niên",
+    "organization": "Hội",
+    "summary": "Giao lưu thể thao giữa các chi hội.",
+    "content": "Các đội đăng ký theo chi hội, thi đấu vòng tròn. (Nội dung minh họa)",
+    "startTime": "2027-03-21T08:00",
+    "location": "Sân thể thao (địa điểm mẫu)",
+    "registrationUrl": "https://forms.google.com/",
+    "registrationDeadline": "2027-03-10T23:59",
+    "images": []
+  },
+  {
+    "id": "hd3",
+    "title": "Hiến máu tình nguyện",
+    "organization": "Đoàn",
+    "summary": "Chương trình chia sẻ giọt máu hồng.",
+    "content": "Người tham gia cần đủ điều kiện sức khỏe theo hướng dẫn y tế. (Nội dung minh họa)",
+    "startTime": "2026-11-08T07:30",
+    "location": "Hội trường (địa điểm mẫu)",
+    "registrationUrl": "https://forms.google.com/",
+    "registrationDeadline": "2026-11-05T17:00",
+    "images": [
+      "https://picsum.photos/seed/hd3-0/800/600",
+      "https://picsum.photos/seed/hd3-1/800/600"
+    ]
+  },
+  {
+    "id": "hd4",
+    "title": "Đêm hội Trung thu cho em",
+    "organization": "Hội",
+    "summary": "Vui Trung thu cùng thiếu nhi.",
+    "content": "Tổ chức trò chơi, văn nghệ và phá cỗ. (Nội dung minh họa)",
+    "startTime": "2026-09-24T18:30",
+    "location": "Sân nhà văn hóa (địa điểm mẫu)",
+    "registrationUrl": "",
+    "registrationDeadline": "",
+    "images": []
+  }
+]
